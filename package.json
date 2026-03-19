@@ -1,0 +1,44 @@
+{
+  "name": "sircar-api",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun run --hot src/index.ts",
+    "lint": "bunx oxlint@latest --fix --ignore-pattern 'node_modules/**'",
+    "migrate": "bunx prisma migrate dev",
+    "migrate:deploy": "bunx prisma migrate deploy",
+    "migrate:reset": "bunx prisma migrate reset",
+    "db:push": "bunx prisma db push",
+    "db:studio": "bunx prisma studio",
+    "db:generate": "bunx prisma generate"
+  },
+  "dependencies": {
+    "@hono/oauth-providers": "^0.6.2",
+    "@hono/zod-openapi": "^0.19.2",
+    "@prisma/client": "^6.17.0",
+    "@scalar/hono-api-reference": "^0.5.179",
+    "chalk": "^5.4.1",
+    "google-auth-library": "^9.15.1",
+    "hono": "^4.7.2",
+    "jose": "^6.0.8",
+    "nanoid": "^5.1.3",
+    "nodemailer": "^6.10.0",
+    "pg": "^8.13.3",
+    "prettier": "^3.5.3",
+    "prisma": "^6.17.0",
+    "sharp": "^0.33.5",
+    "stripe": "^17.7.0",
+    "uuid": "^11.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.11.11"
+  },
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
